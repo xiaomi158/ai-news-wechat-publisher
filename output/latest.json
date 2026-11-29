@@ -1,60 +1,87 @@
 {
-  "date": "2026/11/28",
-  "count": 6,
+  "date": "2026/11/29",
+  "count": 9,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Fri, 27 Nov 2026 07:01:20 +0000",
-      "summary": "地图能随时修，记忆能跨任务用",
-      "score": 27
+      "publishedAt": "Sat, 28 Nov 2026 14:12:50 +0000",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+      "score": 33
     },
     {
-      "section": "产品发布与更新",
-      "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
+      "section": "技术与研究",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "company": "Anthropic",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "score": 26
+    },
+    {
+      "section": "技术与研究",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "company": "Gemini",
+      "source": "量子位",
+      "publishedAt": "Sat, 28 Nov 2026 14:29:15 +0000",
+      "summary": "这两天转投Gemini的有福了！",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 10:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 10:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+      "title": "200亿美元…史上最贵AI自媒体",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Fri, 27 Nov 2026 14:07:33 +0000",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "score": 15
+      "publishedAt": "Sat, 28 Nov 2026 14:38:56 +0000",
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "score": 19
     },
     {
       "section": "技术与研究",
-      "title": "Netflix将GPU可靠性视为分布式系统的问题",
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "score": 14
     }
   ]
 }
