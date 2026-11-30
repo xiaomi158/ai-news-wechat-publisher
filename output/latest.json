@@ -1,87 +1,69 @@
 {
-  "date": "2026/11/29",
-  "count": 9,
+  "date": "2026/11/30",
+  "count": 7,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "section": "产品发布与更新",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Sat, 28 Nov 2026 14:12:50 +0000",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "score": 33
+      "publishedAt": "Mon, 30 Nov 2026 03:41:09 +0000",
+      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+      "score": 38
     },
     {
-      "section": "技术与研究",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "company": "Anthropic",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "section": "产品发布与更新",
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Mon, 30 Nov 2026 11:00:00 GMT",
+      "summary": "点击查看原文>",
       "score": 26
     },
     {
       "section": "技术与研究",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
       "company": "Gemini",
-      "source": "量子位",
-      "publishedAt": "Sat, 28 Nov 2026 14:29:15 +0000",
-      "summary": "这两天转投Gemini的有福了！",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "company": "OpenAI",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "publishedAt": "Mon, 30 Nov 2026 09:53:42 GMT",
       "summary": "点击查看原文>",
-      "score": 18
+      "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Sun, 29 Nov 2026 10:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "200亿美元…史上最贵AI自媒体",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Sat, 28 Nov 2026 14:38:56 +0000",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "score": 19
+      "publishedAt": "Mon, 30 Nov 2026 00:41:41 +0000",
+      "summary": "原生货运物理AI",
+      "score": 22
     },
     {
       "section": "技术与研究",
-      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "publishedAt": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
       "score": 14
+    },
+    {
+      "section": "技术与研究",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "company": "腾讯",
+      "source": "量子位",
+      "publishedAt": "Sun, 29 Nov 2026 06:48:54 +0000",
+      "summary": "暂无摘要",
+      "score": 20
+    },
+    {
+      "section": "技术与研究",
+      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Sun, 29 Nov 2026 21:52:37 GMT",
+      "summary": "点击查看原文>",
+      "score": 19
     }
   ]
 }
