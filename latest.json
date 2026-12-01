@@ -1,69 +1,114 @@
 {
-  "date": "2026/11/30",
-  "count": 7,
+  "date": "2026/12/1",
+  "count": 12,
   "articles": [
     {
-      "section": "产品发布与更新",
-      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "company": "",
+      "section": "技术与研究",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "company": "百度",
       "source": "量子位",
-      "publishedAt": "Mon, 30 Nov 2026 03:41:09 +0000",
-      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
-      "score": 38
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 26
+      "publishedAt": "Tue, 01 Dec 2026 09:25:58 +0000",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "score": 42
     },
     {
       "section": "技术与研究",
-      "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
-      "company": "Gemini",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Tue, 01 Dec 2026 05:02:59 +0000",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "score": 37
+    },
+    {
+      "section": "技术与研究",
+      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Mon, 30 Nov 2026 09:53:42 GMT",
+      "publishedAt": "Tue, 01 Dec 2026 14:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Mon, 30 Nov 2026 00:41:41 +0000",
-      "summary": "原生货运物理AI",
+      "source": "MIT Technology Review",
+      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+      "score": 23
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Tue, 01 Dec 2026 18:59:59 GMT",
+      "summary": "点击查看原文>",
       "score": 22
     },
     {
       "section": "技术与研究",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "publishedAt": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "publishedAt": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 30 Nov 2026 18:19:07 +0000",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "company": "Claude",
+      "source": "量子位",
+      "publishedAt": "Tue, 01 Dec 2026 04:01:15 +0000",
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "score": 14
+      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "score": 19
     },
     {
       "section": "技术与研究",
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "company": "腾讯",
-      "source": "量子位",
-      "publishedAt": "Sun, 29 Nov 2026 06:48:54 +0000",
-      "summary": "暂无摘要",
-      "score": 20
-    },
-    {
-      "section": "技术与研究",
-      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 29 Nov 2026 21:52:37 GMT",
+      "publishedAt": "Tue, 01 Dec 2026 15:29:12 GMT",
       "summary": "点击查看原文>",
-      "score": 19
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 30 Nov 2026 16:40:30 +0000",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+      "score": 16
     }
   ]
 }
