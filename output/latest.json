@@ -1,114 +1,87 @@
 {
-  "date": "2026/12/1",
-  "count": 12,
+  "date": "2026/12/2",
+  "count": 9,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "company": "百度",
-      "source": "量子位",
-      "publishedAt": "Tue, 01 Dec 2026 09:25:58 +0000",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "score": 42
-    },
-    {
-      "section": "技术与研究",
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Tue, 01 Dec 2026 05:02:59 +0000",
-      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-      "score": 37
-    },
-    {
-      "section": "技术与研究",
-      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Tue, 01 Dec 2026 14:00:00 GMT",
+      "publishedAt": "Wed, 02 Dec 2026 19:27:38 GMT",
       "summary": "点击查看原文>",
-      "score": 24
-    },
-    {
-      "section": "技术与研究",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-      "score": 23
+      "score": 36
     },
     {
       "section": "产品发布与更新",
-      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Tue, 01 Dec 2026 18:59:59 GMT",
-      "summary": "点击查看原文>",
-      "score": 22
-    },
-    {
-      "section": "技术与研究",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "company": "OpenAI",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 30 Nov 2026 21:17:40 +0000",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "score": 19
-    },
-    {
-      "section": "技术与研究",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "company": "OpenAI",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "score": 19
-    },
-    {
-      "section": "技术与研究",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "company": "Claude",
       "source": "量子位",
-      "publishedAt": "Tue, 01 Dec 2026 04:01:15 +0000",
-      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "publishedAt": "Wed, 02 Dec 2026 06:22:10 +0000",
+      "summary": "万亿参数，2200 Token/s",
+      "score": 34
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Wed, 02 Dec 2026 00:05:16 +0000",
+      "summary": "明年要把72颗Rubin送进太空",
+      "score": 30
+    },
+    {
+      "section": "技术与研究",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 02 Dec 2026 16:55:23 +0000",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
       "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "company": "",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "company": "OpenAI",
       "source": "TechCrunch AI",
-      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "score": 19
+      "publishedAt": "Wed, 02 Dec 2026 14:35:00 +0000",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Tue, 01 Dec 2026 15:29:12 GMT",
+      "publishedAt": "Wed, 02 Dec 2026 17:04:31 GMT",
       "summary": "点击查看原文>",
-      "score": 18
+      "score": 21
+    },
+    {
+      "section": "投融资与并购",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Wed, 02 Dec 2026 06:04:44 +0000",
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "score": 26
     },
     {
       "section": "技术与研究",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "company": "Anthropic",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
-      "score": 16
+      "source": "InfoQ",
+      "publishedAt": "Wed, 02 Dec 2026 19:47:37 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
     }
   ]
 }
