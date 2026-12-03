@@ -1,85 +1,85 @@
 {
-  "date": "2026/12/2",
+  "date": "2026/12/3",
   "count": 9,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Wed, 02 Dec 2026 19:27:38 GMT",
-      "summary": "点击查看原文>",
-      "score": 36
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "summary": "万亿参数，2200 Token/s",
-      "score": 34
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 02 Dec 2026 00:05:16 +0000",
-      "summary": "明年要把72颗Rubin送进太空",
-      "score": 30
-    },
-    {
-      "section": "技术与研究",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "company": "NVIDIA",
       "source": "TechCrunch AI",
-      "publishedAt": "Wed, 02 Dec 2026 16:55:23 +0000",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "publishedAt": "Thu, 03 Dec 2026 22:22:38 +0000",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
       "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "company": "OpenAI",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Wed, 02 Dec 2026 14:35:00 +0000",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "publishedAt": "Thu, 03 Dec 2026 19:59:55 +0000",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
       "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Thu, 03 Dec 2026 06:41:33 +0000",
+      "summary": "AI数据行业的游戏规则变了",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Wed, 02 Dec 2026 17:04:31 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 21:47:44 GMT",
       "summary": "点击查看原文>",
       "score": 21
     },
     {
-      "section": "投融资与并购",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "section": "技术与研究",
+      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "company": "OpenAI",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 03 Dec 2026 15:33:59 GMT",
+      "summary": "点击查看原文>",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "Building for two complementary modes of AI work",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 02 Dec 2026 06:04:44 +0000",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "score": 26
+      "source": "MIT Technology Review",
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "company": "Anthropic",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "company": "NVIDIA",
       "source": "TechCrunch AI",
-      "publishedAt": "Wed, 02 Dec 2026 14:00:00 +0000",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "score": 23
+      "publishedAt": "Thu, 03 Dec 2026 15:48:02 +0000",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "title": "企业 AI 的下一场硬仗，在数据层",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Wed, 02 Dec 2026 19:47:37 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 21:42:25 GMT",
       "summary": "点击查看原文>",
       "score": 18
     }
