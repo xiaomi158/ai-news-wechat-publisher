@@ -1,87 +1,69 @@
 {
-  "date": "2026/12/3",
-  "count": 9,
+  "date": "2026/12/4",
+  "count": 7,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Thu, 03 Dec 2026 22:22:38 +0000",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "score": 23
+      "section": "产品发布与更新",
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "company": "腾讯",
+      "source": "量子位",
+      "publishedAt": "Fri, 04 Dec 2026 01:39:44 +0000",
+      "summary": "让认知与“感知行动”高效协作",
+      "score": 32
     },
     {
       "section": "技术与研究",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Thu, 03 Dec 2026 19:59:55 +0000",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "score": 23
+      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+      "company": "百度",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 04 Dec 2026 16:16:12 GMT",
+      "summary": "点击查看原文>",
+      "score": 26
     },
     {
       "section": "技术与研究",
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Thu, 03 Dec 2026 06:41:33 +0000",
-      "summary": "AI数据行业的游戏规则变了",
-      "score": 21
+      "publishedAt": "Fri, 04 Dec 2026 03:23:36 +0000",
+      "summary": "许华哲创业最新交卷",
+      "score": 20
     },
     {
       "section": "技术与研究",
-      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 03 Dec 2026 21:47:44 GMT",
-      "summary": "点击查看原文>",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
-      "company": "OpenAI",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 03 Dec 2026 15:33:59 GMT",
-      "summary": "点击查看原文>",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "Building for two complementary modes of AI work",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
       "company": "",
       "source": "MIT Technology Review",
-      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-      "score": 21
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+      "score": 20
     },
     {
       "section": "技术与研究",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 04 Dec 2026 15:17:03 GMT",
+      "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "company": "NVIDIA",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Thu, 03 Dec 2026 15:48:02 +0000",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "score": 21
+      "publishedAt": "Thu, 03 Dec 2026 16:27:49 +0000",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "score": 17
     },
     {
       "section": "技术与研究",
-      "title": "企业 AI 的下一场硬仗，在数据层",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 03 Dec 2026 21:42:25 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "company": "Grok",
+      "source": "量子位",
+      "publishedAt": "Fri, 04 Dec 2026 06:37:47 +0000",
+      "summary": "暂无摘要",
+      "score": 19
     }
   ]
 }
