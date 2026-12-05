@@ -1,69 +1,87 @@
 {
-  "date": "2026/12/4",
-  "count": 7,
+  "date": "2026/12/5",
+  "count": 9,
   "articles": [
     {
-      "section": "产品发布与更新",
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "company": "腾讯",
-      "source": "量子位",
-      "publishedAt": "Fri, 04 Dec 2026 01:39:44 +0000",
-      "summary": "让认知与“感知行动”高效协作",
-      "score": 32
-    },
-    {
       "section": "技术与研究",
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "company": "百度",
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "company": "Kimi",
       "source": "InfoQ",
-      "publishedAt": "Fri, 04 Dec 2026 16:16:12 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 18:11:03 GMT",
       "summary": "点击查看原文>",
-      "score": 26
+      "score": 27
     },
     {
       "section": "技术与研究",
-      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Fri, 04 Dec 2026 03:23:36 +0000",
-      "summary": "许华哲创业最新交卷",
-      "score": 20
+      "source": "InfoQ",
+      "publishedAt": "Sat, 05 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
       "company": "",
       "source": "MIT Technology Review",
       "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
-      "score": 20
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Fri, 04 Dec 2026 15:17:03 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
+      "source": "MIT Technology Review",
+      "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+      "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Thu, 03 Dec 2026 16:27:49 +0000",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "score": 17
-    },
-    {
-      "section": "技术与研究",
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "company": "Grok",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "company": "豆包",
       "source": "量子位",
-      "publishedAt": "Fri, 04 Dec 2026 06:37:47 +0000",
-      "summary": "暂无摘要",
-      "score": 19
+      "publishedAt": "Fri, 04 Dec 2026 06:30:35 +0000",
+      "summary": "全组共用一个AI同事，超丝滑！",
+      "score": 15
+    },
+    {
+      "section": "技术与研究",
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "company": "Claude",
+      "source": "InfoQ",
+      "publishedAt": "Sat, 05 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Fri, 04 Dec 2026 18:52:15 +0000",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "score": 21
     }
   ]
 }
