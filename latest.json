@@ -1,87 +1,69 @@
 {
-  "date": "2026/12/5",
-  "count": 9,
+  "date": "2026/12/6",
+  "count": 7,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "company": "Kimi",
+      "section": "产品发布与更新",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Fri, 04 Dec 2026 18:11:03 GMT",
+      "publishedAt": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 33
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "company": "Gemini",
+      "source": "InfoQ",
+      "publishedAt": "Sun, 06 Dec 2026 11:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 32
+    },
+    {
+      "section": "技术与研究",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Sun, 06 Dec 2026 04:13:24 +0000",
+      "summary": "Agent框架也有苦涩的教训",
+      "score": 31
+    },
+    {
+      "section": "技术与研究",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "company": "Claude",
+      "source": "量子位",
+      "publishedAt": "Sat, 05 Dec 2026 09:19:34 +0000",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Sun, 06 Dec 2026 10:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 27
     },
     {
       "section": "技术与研究",
-      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Sat, 05 Dec 2026 10:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 24
-    },
-    {
-      "section": "技术与研究",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "score": 23
-    },
-    {
-      "section": "技术与研究",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "company": "OpenAI",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "score": 23
-    },
-    {
-      "section": "技术与研究",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "company": "豆包",
       "source": "量子位",
-      "publishedAt": "Fri, 04 Dec 2026 06:30:35 +0000",
-      "summary": "全组共用一个AI同事，超丝滑！",
+      "publishedAt": "Sat, 05 Dec 2026 09:22:59 +0000",
+      "summary": "循环放进编码器，真的更有用吗？",
       "score": 15
-    },
-    {
-      "section": "技术与研究",
-      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "company": "Claude",
-      "source": "InfoQ",
-      "publishedAt": "Sat, 05 Dec 2026 10:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 04 Dec 2026 18:52:15 +0000",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "score": 21
     }
   ]
 }
