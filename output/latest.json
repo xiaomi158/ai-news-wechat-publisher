@@ -1,69 +1,69 @@
 {
-  "date": "2026/12/6",
+  "date": "2026/12/7",
   "count": 7,
   "articles": [
     {
-      "section": "产品发布与更新",
-      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Sun, 06 Dec 2026 10:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 33
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
-      "company": "Gemini",
-      "source": "InfoQ",
-      "publishedAt": "Sun, 06 Dec 2026 11:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 32
-    },
-    {
       "section": "技术与研究",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Sun, 06 Dec 2026 04:13:24 +0000",
-      "summary": "Agent框架也有苦涩的教训",
-      "score": 31
+      "publishedAt": "Mon, 07 Dec 2026 03:25:08 +0000",
+      "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+      "score": 34
     },
     {
       "section": "技术与研究",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "company": "Claude",
-      "source": "量子位",
-      "publishedAt": "Sat, 05 Dec 2026 09:19:34 +0000",
-      "summary": "Anthropic公开历代Claude训练底牌",
-      "score": 23
+      "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+      "company": "Grok",
+      "source": "InfoQ",
+      "publishedAt": "Mon, 07 Dec 2026 12:01:07 GMT",
+      "summary": "点击查看原文>",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Mon, 07 Dec 2026 12:11:32 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "publishedAt": "Mon, 07 Dec 2026 12:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 27
+      "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Sat, 05 Dec 2026 09:22:59 +0000",
-      "summary": "循环放进编码器，真的更有用吗？",
-      "score": 15
+      "source": "TechCrunch AI",
+      "publishedAt": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "score": 14
     }
   ]
 }
