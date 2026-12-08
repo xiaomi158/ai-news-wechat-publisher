@@ -1,69 +1,105 @@
 {
-  "date": "2026/12/7",
-  "count": 7,
+  "date": "2026/12/8",
+  "count": 11,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "section": "产品发布与更新",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Mon, 07 Dec 2026 03:25:08 +0000",
-      "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
-      "score": 34
+      "publishedAt": "Tue, 08 Dec 2026 02:50:12 +0000",
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
-      "company": "Grok",
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Tue, 08 Dec 2026 01:01:02 +0000",
+      "summary": "做出“影像云平台+大模型”长期运营新模式",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "company": "Anthropic",
       "source": "InfoQ",
-      "publishedAt": "Mon, 07 Dec 2026 12:01:07 GMT",
+      "publishedAt": "Tue, 08 Dec 2026 16:23:48 GMT",
       "summary": "点击查看原文>",
-      "score": 21
+      "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "company": "NVIDIA",
       "source": "TechCrunch AI",
-      "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
-      "company": "",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "company": "OpenAI",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "Evaluate skill-equipped agents with Strands Evals and Amazon Bedrock AgentCore",
+      "company": "Amazon",
       "source": "InfoQ",
-      "publishedAt": "Mon, 07 Dec 2026 12:11:32 GMT",
+      "publishedAt": "Tue, 08 Dec 2026 16:19:53 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Tue, 08 Dec 2026 05:59:40 +0000",
+      "summary": "87美元搓出复杂3D大作",
+      "score": 22
+    },
+    {
+      "section": "技术与研究",
+      "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Mon, 07 Dec 2026 12:00:00 GMT",
+      "publishedAt": "Tue, 08 Dec 2026 16:19:46 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Sun, 06 Dec 2026 16:32:36 +0000",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "score": 14
+      "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "score": 16
     }
   ]
 }
