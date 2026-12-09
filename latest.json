@@ -1,105 +1,105 @@
 {
-  "date": "2026/12/8",
+  "date": "2026/12/9",
   "count": 11,
   "articles": [
     {
       "section": "产品发布与更新",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Tue, 08 Dec 2026 02:50:12 +0000",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "publishedAt": "Wed, 09 Dec 2026 02:36:50 +0000",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "score": 31
+    },
+    {
+      "section": "技术与研究",
+      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Wed, 09 Dec 2026 15:37:16 GMT",
+      "summary": "点击查看原文>",
       "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Tue, 08 Dec 2026 01:01:02 +0000",
-      "summary": "做出“影像云平台+大模型”长期运营新模式",
-      "score": 23
-    },
-    {
-      "section": "技术与研究",
-      "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
-      "company": "Anthropic",
-      "source": "InfoQ",
-      "publishedAt": "Tue, 08 Dec 2026 16:23:48 GMT",
-      "summary": "点击查看原文>",
-      "score": 23
-    },
-    {
-      "section": "技术与研究",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "company": "OpenAI",
-      "source": "MIT Technology Review",
-      "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "company": "OpenAI",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "score": 19
-    },
-    {
-      "section": "技术与研究",
-      "title": "Evaluate skill-equipped agents with Strands Evals and Amazon Bedrock AgentCore",
-      "company": "Amazon",
-      "source": "InfoQ",
-      "publishedAt": "Tue, 08 Dec 2026 16:19:53 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Tue, 08 Dec 2026 05:59:40 +0000",
-      "summary": "87美元搓出复杂3D大作",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "company": "Google",
+      "source": "Ars Technica",
+      "publishedAt": "Tue, 08 Dec 2026 17:14:00 +0000",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
       "score": 22
     },
     {
       "section": "技术与研究",
-      "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Wed, 09 Dec 2026 06:37:56 +0000",
+      "summary": "MEET2027智能未来大会",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 08 Dec 2026 20:08:46 +0000",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "company": "Anthropic",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Tue, 08 Dec 2026 16:19:46 GMT",
+      "publishedAt": "Wed, 09 Dec 2026 15:25:31 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "source": "MIT Technology Review",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
       "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Tue, 08 Dec 2026 09:40:15 +0000",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.  As befits a streamer whose…",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:38 +0000",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Tue, 08 Dec 2026 15:31:18 +0000",
+      "summary": "站到人与AI第一次交换意图的入口",
+      "score": 18
     }
   ]
 }
