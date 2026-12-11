@@ -1,105 +1,78 @@
 {
-  "date": "2026/12/10",
-  "count": 11,
+  "date": "2026/12/11",
+  "count": 8,
   "articles": [
     {
-      "section": "产品发布与更新",
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "section": "技术与研究",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "company": "Gemini",
+      "source": "Ars Technica",
+      "publishedAt": "Thu, 10 Dec 2026 17:25:57 +0000",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "score": 25
+    },
+    {
+      "section": "技术与研究",
+      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Thu, 10 Dec 2026 14:57:25 GMT",
+      "publishedAt": "Fri, 11 Dec 2026 14:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 29
-    },
-    {
-      "section": "技术与研究",
-      "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
-      "company": "Claude",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 25
-    },
-    {
-      "section": "技术与研究",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "company": "Apple",
-      "source": "TechCrunch AI",
-      "publishedAt": "Wed, 09 Dec 2026 17:47:47 +0000",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "score": 25
-    },
-    {
-      "section": "技术与研究",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
-      "score": 25
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "company": "Google",
-      "source": "TechCrunch AI",
-      "publishedAt": "Wed, 09 Dec 2026 17:50:19 +0000",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
       "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 09 Dec 2026 15:49:30 +0000",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 09 Dec 2026 15:22:15 +0000",
-      "summary": "白菜价满血MiniMax H3",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "publishedAt": "Fri, 11 Dec 2026 15:48:39 GMT",
       "summary": "点击查看原文>",
       "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
       "company": "NVIDIA",
       "source": "TechCrunch AI",
-      "publishedAt": "Thu, 10 Dec 2026 00:38:14 +0000",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "publishedAt": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "The Download: AI maps the world, and reverse game theory",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "company": "Gemini",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "score": 20
+    },
+    {
+      "section": "技术与研究",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
       "company": "",
       "source": "MIT Technology Review",
-      "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+      "publishedAt": "Thu, 10 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
       "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 11 Dec 2026 15:37:16 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
     }
   ]
 }
