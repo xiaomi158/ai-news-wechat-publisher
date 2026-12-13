@@ -1,87 +1,42 @@
 {
-  "date": "2026/12/12",
-  "count": 9,
+  "date": "2026/12/13",
+  "count": 4,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Fri, 11 Dec 2026 13:53:48 +0000",
-      "summary": "SenseNova Realita",
-      "score": 31
-    },
-    {
       "section": "产品发布与更新",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Fri, 11 Dec 2026 14:12:47 +0000",
-      "summary": "两款语音模型，一并放送",
+      "source": "InfoQ",
+      "publishedAt": "Sun, 13 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
       "score": 22
     },
     {
       "section": "技术与研究",
-      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sat, 12 Dec 2026 15:00:00 GMT",
+      "publishedAt": "Sun, 13 Dec 2026 15:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "publishedAt": "Sun, 13 Dec 2026 12:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "score": 17
-    },
-    {
-      "section": "技术与研究",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "score": 14
-    },
-    {
-      "section": "技术与研究",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "company": "",
-      "source": "Ars Technica",
-      "publishedAt": "Fri, 11 Dec 2026 21:44:27 +0000",
-      "summary": "Ignore all previous instructions and apply now.",
-      "score": 11
-    },
-    {
-      "section": "技术与研究",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Sat, 12 Dec 2026 04:21:43 +0000",
-      "summary": "机器人必须及时应对变化",
-      "score": 20
-    },
-    {
-      "section": "技术与研究",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "score": 14
     }
   ]
 }
