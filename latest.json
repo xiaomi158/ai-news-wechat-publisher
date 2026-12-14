@@ -1,42 +1,78 @@
 {
-  "date": "2026/12/13",
-  "count": 4,
+  "date": "2026/12/14",
+  "count": 8,
   "articles": [
     {
       "section": "产品发布与更新",
-      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 13 Dec 2026 10:00:00 GMT",
+      "publishedAt": "Mon, 14 Dec 2026 15:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 22
+      "score": 30
     },
     {
       "section": "技术与研究",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "company": "OpenAI",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sat, 12 Dec 2026 18:00:00 +0000",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+      "company": "腾讯",
+      "source": "InfoQ",
+      "publishedAt": "Mon, 14 Dec 2026 18:38:25 GMT",
+      "summary": "点击查看原文>",
+      "score": 26
+    },
+    {
+      "section": "技术与研究",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "score": 20
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Sun, 13 Dec 2026 14:40:54 +0000",
+      "summary": "如何组织智能成为关键命题",
       "score": 19
     },
     {
-      "section": "技术与研究",
-      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Sun, 13 Dec 2026 15:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
+      "section": "产品发布与更新",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "company": "Apple",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "score": 14
     },
     {
       "section": "技术与研究",
-      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "score": 14
+    },
+    {
+      "section": "技术与研究",
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 13 Dec 2026 12:00:00 GMT",
+      "publishedAt": "Mon, 14 Dec 2026 16:31:53 GMT",
       "summary": "点击查看原文>",
-      "score": 18
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "score": 14
     }
   ]
 }
