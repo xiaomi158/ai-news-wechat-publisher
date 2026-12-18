@@ -1,96 +1,114 @@
 {
-  "date": "2026/12/17",
-  "count": 10,
+  "date": "2026/12/18",
+  "count": 12,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
-      "company": "Anthropic",
+      "section": "产品发布与更新",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "company": "Gemini",
       "source": "InfoQ",
-      "publishedAt": "Thu, 17 Dec 2026 10:10:02 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 23:39:47 GMT",
       "summary": "点击查看原文>",
+      "score": 35
+    },
+    {
+      "section": "技术与研究",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Thu, 17 Dec 2026 10:54:26 +0000",
+      "summary": "国产算力生态迎来新变量",
+      "score": 33
+    },
+    {
+      "section": "技术与研究",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Thu, 17 Dec 2026 11:48:44 +0000",
+      "summary": "24小时AI自主科研系统，完全开源",
+      "score": 30
+    },
+    {
+      "section": "技术与研究",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 17 Dec 2026 19:30:32 +0000",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
       "score": 26
     },
     {
       "section": "技术与研究",
-      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 17 Dec 2026 10:36:04 GMT",
-      "summary": "点击查看原文>",
-      "score": 24
-    },
-    {
-      "section": "技术与研究",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Wed, 16 Dec 2026 20:40:00 +0000",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "publishedAt": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "score": 21
     },
     {
-      "section": "产品发布与更新",
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 16 Dec 2026 07:33:27 +0000",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "score": 19
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 16 Dec 2026 07:17:20 +0000",
-      "summary": "多场景交互AI硬件解决方案发布",
-      "score": 19
-    },
-    {
       "section": "技术与研究",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Wed, 16 Dec 2026 15:54:58 +0000",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "title": "Why is the world so worried about China’s control of rare earths?",
       "company": "",
       "source": "MIT Technology Review",
-      "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
-      "score": 16
+      "publishedAt": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Wed, 16 Dec 2026 13:30:00 +0000",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
-      "company": "腾讯",
+      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+      "company": "豆包",
       "source": "InfoQ",
-      "publishedAt": "Thu, 17 Dec 2026 10:00:00 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 20:51:08 GMT",
       "summary": "点击查看原文>",
-      "score": 23
+      "score": 19
     },
     {
       "section": "技术与研究",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Thu, 17 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 17 Dec 2026 20:52:29 +0000",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "company": "OpenAI",
       "source": "量子位",
-      "publishedAt": "Wed, 16 Dec 2026 09:43:28 +0000",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "score": 15
+      "publishedAt": "Thu, 17 Dec 2026 09:34:39 +0000",
+      "summary": "暂无摘要",
+      "score": 20
+    },
+    {
+      "section": "技术与研究",
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "company": "豆包",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 17 Dec 2026 20:23:18 GMT",
+      "summary": "点击查看原文>",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "score": 16
     }
   ]
 }
