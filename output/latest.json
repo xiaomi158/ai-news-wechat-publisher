@@ -1,114 +1,123 @@
 {
-  "date": "2026/12/18",
-  "count": 12,
+  "date": "2026/12/19",
+  "count": 13,
   "articles": [
     {
       "section": "产品发布与更新",
-      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "company": "Gemini",
+      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Thu, 17 Dec 2026 23:39:47 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 11:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 35
+      "score": 25
     },
     {
-      "section": "技术与研究",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Thu, 17 Dec 2026 10:54:26 +0000",
-      "summary": "国产算力生态迎来新变量",
-      "score": 33
-    },
-    {
-      "section": "技术与研究",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Thu, 17 Dec 2026 11:48:44 +0000",
-      "summary": "24小时AI自主科研系统，完全开源",
-      "score": 30
-    },
-    {
-      "section": "技术与研究",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "company": "",
+      "section": "产品发布与更新",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "company": "Google",
       "source": "TechCrunch AI",
-      "publishedAt": "Thu, 17 Dec 2026 19:30:32 +0000",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-      "score": 26
+      "publishedAt": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "company": "",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "company": "Anthropic",
       "source": "TechCrunch AI",
-      "publishedAt": "Fri, 18 Dec 2026 01:02:00 +0000",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "publishedAt": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
       "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "Why is the world so worried about China’s control of rare earths?",
+      "title": "Why people aren’t always on board with longevity research",
       "company": "",
       "source": "MIT Technology Review",
-      "publishedAt": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
       "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
-      "company": "豆包",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 17 Dec 2026 20:51:08 GMT",
-      "summary": "点击查看原文>",
-      "score": 19
-    },
-    {
-      "section": "技术与研究",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "title": "The shocking methane math of the data center boom",
       "company": "",
       "source": "MIT Technology Review",
-      "publishedAt": "Thu, 17 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "publishedAt": "Thu, 17 Dec 2026 20:52:29 +0000",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
       "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "company": "OpenAI",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "company": "Meta",
       "source": "量子位",
-      "publishedAt": "Thu, 17 Dec 2026 09:34:39 +0000",
+      "publishedAt": "Fri, 18 Dec 2026 09:38:37 +0000",
       "summary": "暂无摘要",
       "score": 20
     },
     {
+      "section": "产品发布与更新",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "company": "MiniMax",
+      "source": "量子位",
+      "publishedAt": "Fri, 18 Dec 2026 13:33:17 +0000",
+      "summary": "大Bench理论是对的",
+      "score": 19
+    },
+    {
       "section": "技术与研究",
-      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "company": "豆包",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "company": "Gemini",
+      "source": "Ars Technica",
+      "publishedAt": "Fri, 18 Dec 2026 16:33:45 +0000",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Thu, 17 Dec 2026 20:23:18 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 14:31:16 GMT",
       "summary": "点击查看原文>",
+      "score": 14
+    },
+    {
+      "section": "技术与研究",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "These 10 charts show what changed in AI in 2026",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Thu, 17 Dec 2026 09:40:09 +0000",
-      "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "score": 16
+      "source": "量子位",
+      "publishedAt": "Fri, 18 Dec 2026 09:38:27 +0000",
+      "summary": "Livo要做仿生大脑。",
+      "score": 15
+    },
+    {
+      "section": "技术与研究",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 14
     }
   ]
 }
