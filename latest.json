@@ -1,121 +1,49 @@
 {
-  "date": "2026/12/19",
-  "count": 13,
+  "date": "2026/12/20",
+  "count": 5,
   "articles": [
     {
-      "section": "产品发布与更新",
-      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
-      "company": "",
+      "section": "技术与研究",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "company": "Claude",
       "source": "InfoQ",
-      "publishedAt": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "publishedAt": "Sun, 20 Dec 2026 10:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 25
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "company": "Google",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "score": 23
-    },
-    {
-      "section": "技术与研究",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "company": "Anthropic",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "Why people aren’t always on board with longevity research",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "The shocking methane math of the data center boom",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "company": "Meta",
-      "source": "量子位",
-      "publishedAt": "Fri, 18 Dec 2026 09:38:37 +0000",
-      "summary": "暂无摘要",
-      "score": 20
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "company": "MiniMax",
-      "source": "量子位",
-      "publishedAt": "Fri, 18 Dec 2026 13:33:17 +0000",
-      "summary": "大Bench理论是对的",
-      "score": 19
-    },
-    {
-      "section": "技术与研究",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "company": "Gemini",
-      "source": "Ars Technica",
-      "publishedAt": "Fri, 18 Dec 2026 16:33:45 +0000",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "score": 19
-    },
-    {
-      "section": "技术与研究",
-      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Fri, 18 Dec 2026 14:31:16 GMT",
-      "summary": "点击查看原文>",
-      "score": 14
-    },
-    {
-      "section": "技术与研究",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Fri, 18 Dec 2026 23:43:27 +0000",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Fri, 18 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+      "source": "量子位",
+      "publishedAt": "Sat, 19 Dec 2026 15:56:44 +0000",
+      "summary": "没拍到的东西，也能被AI猜出来了！",
+      "score": 17
+    },
+    {
+      "section": "技术与研究",
+      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Sat, 19 Dec 2026 15:25:50 GMT",
+      "summary": "点击查看原文>",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Fri, 18 Dec 2026 09:38:27 +0000",
-      "summary": "Livo要做仿生大脑。",
+      "publishedAt": "Sat, 19 Dec 2026 07:39:59 +0000",
+      "summary": "暂无摘要",
       "score": 15
     },
     {
       "section": "技术与研究",
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "publishedAt": "Sat, 19 Dec 2026 11:00:00 GMT",
       "summary": "点击查看原文>",
       "score": 14
     }
