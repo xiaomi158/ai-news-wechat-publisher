@@ -1,78 +1,105 @@
 {
-  "date": "2026/12/21",
-  "count": 8,
+  "date": "2026/12/22",
+  "count": 11,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
-      "company": "Claude",
+      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Mon, 21 Dec 2026 09:55:40 GMT",
+      "publishedAt": "Mon, 21 Dec 2026 17:42:01 GMT",
       "summary": "点击查看原文>",
-      "score": 39
+      "score": 28
     },
     {
       "section": "技术与研究",
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Sun, 20 Dec 2026 07:11:46 +0000",
-      "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-      "score": 33
-    },
-    {
-      "section": "技术与研究",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "company": "OpenAI",
-      "source": "量子位",
-      "publishedAt": "Sun, 20 Dec 2026 12:47:42 +0000",
-      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "publishedAt": "Mon, 21 Dec 2026 08:34:59 +0000",
+      "summary": "行业首个RUA实时动态操作评测基准",
       "score": 27
     },
     {
       "section": "技术与研究",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
       "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 21 Dec 2026 01:00:00 +0000",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "source": "量子位",
+      "publishedAt": "Mon, 21 Dec 2026 10:35:36 +0000",
+      "summary": "一场实操、六场分享，全景透视大模型高性能推理",
       "score": 24
     },
     {
       "section": "技术与研究",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sun, 20 Dec 2026 21:48:42 +0000",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 20 Dec 2026 15:33:42 GMT",
+      "publishedAt": "Tue, 22 Dec 2026 10:02:36 GMT",
       "summary": "点击查看原文>",
+      "score": 24
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "company": "Anthropic",
+      "source": "TechCrunch AI",
+      "publishedAt": "Mon, 21 Dec 2026 19:30:00 +0000",
+      "summary": "Pricing will remain the same for both models.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "company": "Microsoft",
+      "source": "TechCrunch AI",
+      "publishedAt": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 21 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "title": "The six worst technologies of 2026",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+      "company": "Anthropic",
+      "source": "InfoQ",
+      "publishedAt": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 23
+    },
+    {
+      "section": "技术与研究",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "company": "Google",
+      "source": "TechCrunch AI",
+      "publishedAt": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Sun, 20 Dec 2026 09:23:58 +0000",
-      "summary": "科学大模型正在突破人类感知极限",
-      "score": 27
-    },
-    {
-      "section": "技术与研究",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Sun, 20 Dec 2026 17:26:34 +0000",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "score": 16
+      "publishedAt": "Tue, 22 Dec 2026 01:43:14 +0000",
+      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "score": 19
     }
   ]
 }
