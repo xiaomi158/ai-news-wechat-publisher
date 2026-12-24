@@ -1,105 +1,114 @@
 {
-  "date": "2026/12/22",
-  "count": 11,
+  "date": "2026/12/24",
+  "count": 12,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Mon, 21 Dec 2026 17:42:01 GMT",
-      "summary": "点击查看原文>",
-      "score": 28
-    },
-    {
-      "section": "技术与研究",
-      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-      "company": "",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "company": "百度",
       "source": "量子位",
-      "publishedAt": "Mon, 21 Dec 2026 08:34:59 +0000",
-      "summary": "行业首个RUA实时动态操作评测基准",
-      "score": 27
-    },
-    {
-      "section": "技术与研究",
-      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Mon, 21 Dec 2026 10:35:36 +0000",
-      "summary": "一场实操、六场分享，全景透视大模型高性能推理",
-      "score": 24
-    },
-    {
-      "section": "技术与研究",
-      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Tue, 22 Dec 2026 10:02:36 GMT",
-      "summary": "点击查看原文>",
-      "score": 24
+      "publishedAt": "Wed, 23 Dec 2026 14:10:35 +0000",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "score": 26
     },
     {
       "section": "产品发布与更新",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "company": "Anthropic",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "summary": "Pricing will remain the same for both models.",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "company": "Microsoft",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Mon, 21 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
-      "score": 16
+      "source": "量子位",
+      "publishedAt": "Wed, 23 Dec 2026 10:32:35 +0000",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "score": 25
     },
     {
       "section": "技术与研究",
-      "title": "The six worst technologies of 2026",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
-      "score": 16
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "score": 19
     },
     {
       "section": "技术与研究",
-      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-      "company": "Anthropic",
+      "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "company": "",
       "source": "InfoQ",
-      "publishedAt": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
       "summary": "点击查看原文>",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "The problem with crop-based jet fuel",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+      "score": 18
+    },
+    {
+      "section": "投融资与并购",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Wed, 23 Dec 2026 05:21:23 +0000",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
       "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "company": "Google",
-      "source": "TechCrunch AI",
-      "publishedAt": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "score": 21
+      "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 24 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Tue, 22 Dec 2026 01:43:14 +0000",
-      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
-      "score": 19
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Wed, 23 Dec 2026 13:10:00 +0000",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+      "score": 16
     }
   ]
 }
