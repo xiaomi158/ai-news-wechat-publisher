@@ -1,114 +1,87 @@
 {
-  "date": "2026/12/24",
-  "count": 12,
+  "date": "2026/12/25",
+  "count": 9,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "company": "百度",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "company": "OpenAI",
       "source": "量子位",
-      "publishedAt": "Wed, 23 Dec 2026 14:10:35 +0000",
-      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-      "score": 26
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 23 Dec 2026 10:32:35 +0000",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "score": 25
+      "publishedAt": "Thu, 24 Dec 2026 06:59:29 +0000",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "score": 39
     },
     {
       "section": "技术与研究",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "score": 19
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "company": "Gemini",
+      "source": "量子位",
+      "publishedAt": "Thu, 24 Dec 2026 06:45:06 +0000",
+      "summary": "暂无摘要",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 18
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Wed, 23 Dec 2026 22:19:38 +0000",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "The problem with crop-based jet fuel",
+      "title": "AI is giving people an extreme case of future shock",
       "company": "",
       "source": "MIT Technology Review",
-      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-      "score": 18
-    },
-    {
-      "section": "投融资与并购",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "score": 18
+      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Wed, 23 Dec 2026 05:21:23 +0000",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "score": 23
-    },
-    {
-      "section": "技术与研究",
-      "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Thu, 24 Dec 2026 10:00:00 GMT",
+      "publishedAt": "Fri, 25 Dec 2026 10:10:44 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "title": "Why tech made us feel insane this year",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "company": "ChatGPT",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "score": 14
+    },
+    {
+      "section": "技术与研究",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Wed, 23 Dec 2026 13:10:00 +0000",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "score": 16
+      "source": "量子位",
+      "publishedAt": "Thu, 24 Dec 2026 09:46:28 +0000",
+      "summary": "亮出中国版“AI联合科学家”",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 25 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
     }
   ]
 }

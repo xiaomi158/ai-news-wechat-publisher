@@ -1,0 +1,178 @@
+{
+  "产品发布与更新": [],
+  "技术与研究": [
+    {
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "snippet": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "source": "量子位",
+      "publishedAt": "Thu, 24 Dec 2026 06:59:29 +0000",
+      "region": "国内",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "category": "技术与研究",
+      "company": "OpenAI",
+      "score": 39,
+      "breakdown": {
+        "substance": 14,
+        "importance": 10,
+        "timeliness": 6,
+        "credibility": 9
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "snippet": "",
+      "source": "量子位",
+      "publishedAt": "Thu, 24 Dec 2026 06:45:06 +0000",
+      "region": "国内",
+      "summary": "暂无摘要",
+      "category": "技术与研究",
+      "company": "Gemini",
+      "score": 21,
+      "breakdown": {
+        "substance": 0,
+        "importance": 6,
+        "timeliness": 6,
+        "credibility": 9
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
+      "snippet": "点击查看原文>",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:00 GMT",
+      "region": "国内",
+      "summary": "点击查看原文>",
+      "category": "技术与研究",
+      "company": "",
+      "score": 21,
+      "breakdown": {
+        "substance": 3,
+        "importance": 0,
+        "timeliness": 10,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "snippet": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "source": "MIT Technology Review",
+      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "region": "海外",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "category": "技术与研究",
+      "company": "",
+      "score": 21,
+      "breakdown": {
+        "substance": 0,
+        "importance": 5,
+        "timeliness": 6,
+        "credibility": 10
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+      "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
+      "snippet": "点击查看原文>",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 25 Dec 2026 10:10:44 GMT",
+      "region": "国内",
+      "summary": "点击查看原文>",
+      "category": "技术与研究",
+      "company": "",
+      "score": 18,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 10,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "region": "海外",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "category": "技术与研究",
+      "company": "",
+      "score": 16,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 8,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "region": "海外",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "category": "技术与研究",
+      "company": "ChatGPT",
+      "score": 14,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 6,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "snippet": "亮出中国版“AI联合科学家”",
+      "source": "量子位",
+      "publishedAt": "Thu, 24 Dec 2026 09:46:28 +0000",
+      "region": "国内",
+      "summary": "亮出中国版“AI联合科学家”",
+      "category": "技术与研究",
+      "company": "",
+      "score": 18,
+      "breakdown": {
+        "substance": 3,
+        "importance": 0,
+        "timeliness": 6,
+        "credibility": 9
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+      "url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+      "snippet": "点击查看原文>",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 25 Dec 2026 10:00:00 GMT",
+      "region": "国内",
+      "summary": "点击查看原文>",
+      "category": "技术与研究",
+      "company": "",
+      "score": 18,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 10,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    }
+  ],
+  "投融资与并购": [],
+  "政策与监管": []
+}
