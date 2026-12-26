@@ -1,87 +1,69 @@
 {
-  "date": "2026/12/25",
-  "count": 9,
+  "date": "2026/12/26",
+  "count": 7,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "company": "OpenAI",
-      "source": "量子位",
-      "publishedAt": "Thu, 24 Dec 2026 06:59:29 +0000",
-      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-      "score": 39
+      "section": "产品发布与更新",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Sat, 26 Dec 2026 10:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 29
     },
     {
       "section": "技术与研究",
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "company": "Gemini",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "company": "腾讯",
       "source": "量子位",
-      "publishedAt": "Thu, 24 Dec 2026 06:45:06 +0000",
+      "publishedAt": "Fri, 25 Dec 2026 07:33:54 +0000",
       "summary": "暂无摘要",
-      "score": 21
+      "score": 27
     },
     {
       "section": "技术与研究",
-      "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "company": "Claude",
+      "source": "量子位",
+      "publishedAt": "Sat, 26 Dec 2026 01:57:19 +0000",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "score": 22
+    },
+    {
+      "section": "技术与研究",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Fri, 25 Dec 2026 11:00:00 GMT",
-      "summary": "点击查看原文>",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "AI is giving people an extreme case of future shock",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Fri, 25 Dec 2026 10:10:44 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 10:01:14 GMT",
       "summary": "点击查看原文>",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Why tech made us feel insane this year",
+      "title": "2026 was the year AI pace-quitting became a thing",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "score": 16
+      "publishedAt": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "company": "ChatGPT",
-      "source": "TechCrunch AI",
-      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "score": 14
-    },
-    {
-      "section": "技术与研究",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Thu, 24 Dec 2026 09:46:28 +0000",
-      "summary": "亮出中国版“AI联合科学家”",
-      "score": 18
+      "publishedAt": "Sat, 26 Dec 2026 01:53:26 +0000",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "score": 22
     },
     {
       "section": "技术与研究",
-      "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Fri, 25 Dec 2026 10:00:00 GMT",
+      "publishedAt": "Fri, 25 Dec 2026 18:00:00 GMT",
       "summary": "点击查看原文>",
-      "score": 18
+      "score": 16
     }
   ]
 }
