@@ -1,69 +1,78 @@
 {
-  "date": "2026/12/28",
-  "count": 7,
+  "date": "2026/12/29",
+  "count": 8,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "company": "OpenAI",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "company": "Gemini",
       "source": "量子位",
-      "publishedAt": "Sun, 27 Dec 2026 04:32:38 +0000",
-      "summary": "神经网络只是通向AGI的「脚手架」吗？",
-      "score": 28
+      "publishedAt": "Mon, 28 Dec 2026 07:32:44 +0000",
+      "summary": "巨头集体拉闸",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "company": "Google",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "company": "OpenAI",
       "source": "TechCrunch AI",
-      "publishedAt": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "score": 27
+      "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "score": 21
     },
     {
       "section": "技术与研究",
-      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Mon, 28 Dec 2026 11:15:36 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "summary": "点击查看原文>",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "company": "MiniMax",
+      "source": "量子位",
+      "publishedAt": "Mon, 28 Dec 2026 05:51:57 +0000",
+      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
       "score": 18
     },
     {
       "section": "技术与研究",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+      "company": "Amazon",
+      "source": "InfoQ",
+      "publishedAt": "Tue, 29 Dec 2026 11:47:47 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "3位工程师如何驾驭Agent军团？",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Tue, 29 Dec 2026 10:17:20 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "Can a word-guessing game keep AI under control?",
       "company": "",
       "source": "TechCrunch AI",
-      "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "publishedAt": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "title": "This invisible light could make indoor air safer",
       "company": "",
-      "source": "量子位",
-      "publishedAt": "Sun, 27 Dec 2026 04:35:02 +0000",
-      "summary": "AI正式进入许愿创作时代",
-      "score": 15
+      "source": "MIT Technology Review",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+      "score": 16
     },
     {
       "section": "技术与研究",
-      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
       "company": "",
       "source": "InfoQ",
-      "publishedAt": "Sun, 27 Dec 2026 10:00:00 GMT",
+      "publishedAt": "Mon, 28 Dec 2026 18:36:52 GMT",
       "summary": "点击查看原文>",
-      "score": 14
+      "score": 16
     }
   ]
 }
