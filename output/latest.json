@@ -1,78 +1,78 @@
 {
-  "date": "2026/12/30",
+  "date": "2026/12/31",
   "count": 8,
   "articles": [
     {
       "section": "技术与研究",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "company": "",
-      "source": "量子位",
-      "publishedAt": "Tue, 29 Dec 2026 06:47:36 +0000",
-      "summary": "国产算力快速适配",
-      "score": 33
+      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "company": "Gemini",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 31 Dec 2026 10:40:21 GMT",
+      "summary": "点击查看原文>",
+      "score": 30
     },
     {
       "section": "技术与研究",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "company": "Meta",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Wed, 30 Dec 2026 11:51:56 +0000",
+      "summary": "10余款新品齐发，开发者突破100万",
+      "score": 27
+    },
+    {
+      "section": "技术与研究",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "company": "Google",
       "source": "TechCrunch AI",
-      "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "publishedAt": "Wed, 30 Dec 2026 15:27:00 +0000",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "score": 25
+    },
+    {
+      "section": "技术与研究",
+      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 31 Dec 2026 11:22:11 GMT",
+      "summary": "点击查看原文>",
+      "score": 24
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "company": "",
+      "source": "量子位",
+      "publishedAt": "Wed, 30 Dec 2026 07:52:09 +0000",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "score": 22
+    },
+    {
+      "section": "技术与研究",
+      "title": "Job titles of the future: Neural implant trainer",
+      "company": "",
+      "source": "MIT Technology Review",
+      "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+      "score": 16
+    },
+    {
+      "section": "产品发布与更新",
+      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Wed, 30 Dec 2026 20:30:14 GMT",
+      "summary": "点击查看原文>",
       "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "Four predictions for cybersecurity in 2027",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
       "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
-      "score": 21
-    },
-    {
-      "section": "技术与研究",
-      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Wed, 30 Dec 2026 11:00:59 GMT",
-      "summary": "点击查看原文>",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Tue, 29 Dec 2026 17:15:11 GMT",
-      "summary": "点击查看原文>",
-      "score": 16
-    },
-    {
-      "section": "技术与研究",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "company": "",
-      "source": "TechCrunch AI",
-      "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "score": 18
-    },
-    {
-      "section": "技术与研究",
-      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Tue, 29 Dec 2026 16:11:28 GMT",
-      "summary": "点击查看原文>",
-      "score": 16
+      "source": "量子位",
+      "publishedAt": "Wed, 30 Dec 2026 06:13:28 +0000",
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "score": 22
     }
   ]
 }
