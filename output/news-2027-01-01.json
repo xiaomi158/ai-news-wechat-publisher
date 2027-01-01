@@ -1,0 +1,160 @@
+{
+  "产品发布与更新": [],
+  "技术与研究": [
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "snippet": "时空稀疏视觉大模型XeeAGI，面世了",
+      "source": "量子位",
+      "publishedAt": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "region": "国内",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "category": "技术与研究",
+      "company": "",
+      "score": 23,
+      "breakdown": {
+        "substance": 3,
+        "importance": 5,
+        "timeliness": 6,
+        "credibility": 9
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "snippet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "region": "海外",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "category": "技术与研究",
+      "company": "",
+      "score": 21,
+      "breakdown": {
+        "substance": 0,
+        "importance": 5,
+        "timeliness": 8,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "snippet": "点击查看原文>",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 31 Dec 2026 19:18:43 GMT",
+      "region": "国内",
+      "summary": "点击查看原文>",
+      "category": "技术与研究",
+      "company": "Claude",
+      "score": 19,
+      "breakdown": {
+        "substance": 3,
+        "importance": 0,
+        "timeliness": 8,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "snippet": "点击查看原文>",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 01 Jan 2027 11:00:00 GMT",
+      "region": "国内",
+      "summary": "点击查看原文>",
+      "category": "技术与研究",
+      "company": "",
+      "score": 18,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 10,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "snippet": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "region": "海外",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "category": "技术与研究",
+      "company": "",
+      "score": 16,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 8,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "snippet": "模型能力用于新的行业作业任务",
+      "source": "量子位",
+      "publishedAt": "Thu, 31 Dec 2026 08:16:03 +0000",
+      "region": "国内",
+      "summary": "模型能力用于新的行业作业任务",
+      "category": "技术与研究",
+      "company": "",
+      "score": 18,
+      "breakdown": {
+        "substance": 3,
+        "importance": 0,
+        "timeliness": 6,
+        "credibility": 9
+      },
+      "isDuplicate": false
+    },
+    {
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "snippet": "点击查看原文>",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 01 Jan 2027 00:12:00 GMT",
+      "region": "国内",
+      "summary": "点击查看原文>",
+      "category": "技术与研究",
+      "company": "",
+      "score": 18,
+      "breakdown": {
+        "substance": 0,
+        "importance": 0,
+        "timeliness": 10,
+        "credibility": 8
+      },
+      "isDuplicate": false
+    }
+  ],
+  "投融资与并购": [
+    {
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "snippet": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "source": "量子位",
+      "publishedAt": "Thu, 31 Dec 2026 05:28:39 +0000",
+      "region": "国内",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "category": "投融资与并购",
+      "company": "",
+      "score": 37,
+      "breakdown": {
+        "substance": 14,
+        "importance": 8,
+        "timeliness": 6,
+        "credibility": 9
+      },
+      "isDuplicate": false
+    }
+  ],
+  "政策与监管": []
+}

@@ -1,78 +1,78 @@
 {
-  "date": "2026/12/31",
+  "date": "2027/1/1",
   "count": 8,
   "articles": [
     {
-      "section": "技术与研究",
-      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
-      "company": "Gemini",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 31 Dec 2026 10:40:21 GMT",
-      "summary": "点击查看原文>",
-      "score": 30
-    },
-    {
-      "section": "技术与研究",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "section": "投融资与并购",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Wed, 30 Dec 2026 11:51:56 +0000",
-      "summary": "10余款新品齐发，开发者突破100万",
-      "score": 27
+      "publishedAt": "Thu, 31 Dec 2026 05:28:39 +0000",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "score": 37
     },
     {
       "section": "技术与研究",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "company": "Google",
-      "source": "TechCrunch AI",
-      "publishedAt": "Wed, 30 Dec 2026 15:27:00 +0000",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "score": 25
-    },
-    {
-      "section": "技术与研究",
-      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Thu, 31 Dec 2026 11:22:11 GMT",
-      "summary": "点击查看原文>",
-      "score": 24
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Wed, 30 Dec 2026 07:52:09 +0000",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "score": 22
-    },
-    {
-      "section": "技术与研究",
-      "title": "Job titles of the future: Neural implant trainer",
-      "company": "",
-      "source": "MIT Technology Review",
-      "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000",
-      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
-      "score": 16
-    },
-    {
-      "section": "产品发布与更新",
-      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "company": "",
-      "source": "InfoQ",
-      "publishedAt": "Wed, 30 Dec 2026 20:30:14 GMT",
-      "summary": "点击查看原文>",
+      "publishedAt": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
       "score": 23
     },
     {
       "section": "技术与研究",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "score": 21
+    },
+    {
+      "section": "技术与研究",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "company": "Claude",
+      "source": "InfoQ",
+      "publishedAt": "Thu, 31 Dec 2026 19:18:43 GMT",
+      "summary": "点击查看原文>",
+      "score": 19
+    },
+    {
+      "section": "技术与研究",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 01 Jan 2027 11:00:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "AI is coming up with math that even experts find strange",
+      "company": "",
+      "source": "TechCrunch AI",
+      "publishedAt": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "score": 16
+    },
+    {
+      "section": "技术与研究",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
       "company": "",
       "source": "量子位",
-      "publishedAt": "Wed, 30 Dec 2026 06:13:28 +0000",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "score": 22
+      "publishedAt": "Thu, 31 Dec 2026 08:16:03 +0000",
+      "summary": "模型能力用于新的行业作业任务",
+      "score": 18
+    },
+    {
+      "section": "技术与研究",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "company": "",
+      "source": "InfoQ",
+      "publishedAt": "Fri, 01 Jan 2027 00:12:00 GMT",
+      "summary": "点击查看原文>",
+      "score": 18
     }
   ]
 }
